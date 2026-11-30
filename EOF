@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.venv/
+__pycache__/
+EOF
+git status
+EOF
