@@ -27,3 +27,6 @@ Fichier : `data/FC26_20250921.csv`
 - Draoui Imane
 - Ed-dahbi Safae
 - Chrigui Maryem
+
+Co-authored-by: Draoui Imane <imane.draoui25@ump.ac.ma>
+Co-authored-by: Chrigui Maryem <maryem.chrigui25@ump.ac.ma>
